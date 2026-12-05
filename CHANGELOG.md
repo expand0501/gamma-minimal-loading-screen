@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0
+
+First public release.
+
+- Replaces the GAMMA loading backdrop with black and recolors the progress bar grey.
+- Hides loading tips and their heading.
+- Uses the existing level screenshot packs for location images.
+
 ## 0.1.0
 
 - Extracted the black backdrop and grey progress bar from Expand's loading atlas.

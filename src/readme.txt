@@ -1,4 +1,4 @@
-GAMMA Minimal Loading Screen by Expand 0.1.0
+GAMMA Minimal Loading Screen by Expand 1.0.0
 
 Black loading screen backdrop, grey progress bar, and hidden tips.
 Level screenshots still come from the installed loading-screen mods.

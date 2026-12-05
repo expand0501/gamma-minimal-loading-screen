@@ -1,5 +1,7 @@
 # GAMMA Minimal Loading Screen
 
+[Download the latest release](https://github.com/expand0501/gamma-minimal-loading-screen/releases/latest)
+
 A standalone MO2 patch by Expand for a black loading backdrop, grey progress bar, and hidden loading tips. Level screenshots still come from the installed loading-screen mods.
 
 Enable the patch at a higher priority than **G.A.M.M.A. UI**, **GAMMA Loading Screens - CS Eden** (including variants), and any other loading UI overrides. To switch from the full **G.A.M.M.A. UI - Expand** copy, enable the original **G.A.M.M.A. UI**, disable **G.A.M.M.A. UI - Expand**, and keep your level screenshot mod enabled. Safe to add or remove mid-playthrough.
@@ -7,6 +9,8 @@ Enable the patch at a higher priority than **G.A.M.M.A. UI**, **GAMMA Loading Sc
 Report issues with the MO2 profile, mod priority, and a screenshot of the loading screen.
 
 ## Русский
+
+[Скачать последнюю версию](https://github.com/expand0501/gamma-minimal-loading-screen/releases/latest)
 
 Отдельный патч для MO2 от Expand. Делает фон экрана загрузки чёрным, перекрашивает полосу загрузки в серый и скрывает подсказки. Снимки локаций по-прежнему берутся из установленных модов.
 
