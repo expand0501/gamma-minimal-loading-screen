@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Added an optional MCM checkbox to restore single-player loading tips. Off by default.
+
 ## 1.0.0
 
 First public release.

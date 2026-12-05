@@ -1,6 +1,8 @@
-GAMMA Minimal Loading Screen by Expand 1.0.0
+GAMMA Minimal Loading Screen by Expand 1.1.0
 
-Black loading screen backdrop, grey progress bar, and hidden tips.
+Black loading screen backdrop, grey progress bar, and tips hidden by default.
+To restore tips in single-player, enable Show loading tips on the mod's MCM
+page and click Apply. The option takes effect on the next load.
 Level screenshots still come from the installed loading-screen mods.
 
 Install and enable in MO2. Give this mod higher priority than G.A.M.M.A. UI,
@@ -12,7 +14,9 @@ mod enabled. Safe to add or remove mid-playthrough.
 Credits: Expand (texture edits), G.A.M.M.A. and CS Eden (loading UI),
 and LCKR (tip suppression used in Main Menu & MCM UI Tweaks).
 
-Чёрный фон экрана загрузки, серая полоса загрузки и скрытые подсказки.
+Чёрный фон экрана загрузки и серая полоса загрузки. Подсказки по умолчанию скрыты.
+Чтобы вернуть их в одиночной игре, включите «Показывать подсказки при загрузке»
+на странице мода в MCM и нажмите «Применить». Настройка действует со следующей загрузки.
 Снимки локаций по-прежнему берутся из установленных модов.
 
 Установите и включите мод в MO2. Назначьте ему приоритет выше G.A.M.M.A. UI,

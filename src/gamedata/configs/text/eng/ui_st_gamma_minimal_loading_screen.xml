@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+    <string id="ui_mcm_menu_gamma_minimal_loading_screen">
+        <text>GAMMA Minimal Loading Screen</text>
+    </string>
+    <string id="ui_mcm_gamma_minimal_loading_screen_credits">
+        <text>By Expand</text>
+    </string>
+    <string id="ui_mcm_gamma_minimal_loading_screen_show_tips">
+        <text>Show loading tips</text>
+    </string>
+    <string id="ui_mcm_gamma_minimal_loading_screen_show_tips_desc">
+        <text>Show tips while loading in single-player. Takes effect on the next load after you click Apply.</text>
+    </string>
+</string_table>

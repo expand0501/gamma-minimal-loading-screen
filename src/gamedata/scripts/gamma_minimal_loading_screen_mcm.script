@@ -1,0 +1,35 @@
+local defaults = {
+    show_tips = false,
+}
+local show_tips
+
+function on_mcm_load()
+    return {
+        id = "gamma_minimal_loading_screen", sh = true, gr = {
+            { id = "credits", type = "desc", text = "ui_mcm_gamma_minimal_loading_screen_credits" },
+            { id = "show_tips", type = "check", val = 1, def = defaults.show_tips },
+        }
+    }
+end
+
+function should_show_tips()
+    if show_tips == nil then
+        local value
+        if ui_mcm and ui_mcm.get then
+            value = ui_mcm.get("gamma_minimal_loading_screen/show_tips")
+        end
+        if value == nil then
+            value = defaults.show_tips
+        end
+        show_tips = value
+    end
+    return show_tips
+end
+
+local function on_option_change()
+    show_tips = nil
+end
+
+function on_game_start()
+    RegisterScriptCallback("on_option_change", on_option_change)
+end

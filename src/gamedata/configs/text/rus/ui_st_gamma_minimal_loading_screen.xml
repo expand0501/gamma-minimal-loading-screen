@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+    <string id="ui_mcm_menu_gamma_minimal_loading_screen">
+        <text>Минималистичный экран загрузки GAMMA</text>
+    </string>
+    <string id="ui_mcm_gamma_minimal_loading_screen_credits">
+        <text>Автор: Expand</text>
+    </string>
+    <string id="ui_mcm_gamma_minimal_loading_screen_show_tips">
+        <text>Показывать подсказки при загрузке</text>
+    </string>
+    <string id="ui_mcm_gamma_minimal_loading_screen_show_tips_desc">
+        <text>Показывает подсказки при загрузке в одиночной игре. Действует со следующей загрузки после нажатия «Применить».</text>
+    </string>
+</string_table>

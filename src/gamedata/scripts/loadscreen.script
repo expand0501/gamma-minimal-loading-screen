@@ -1,6 +1,12 @@
--- The engine skips the tip header, number, and body when the tip ID is zero.
+local random = math.random
+-- Vanilla selects from these IDs, which are present in the supported GAMMA tip tables.
+local tip_count = 101
+
 function get_tip_number()
-    return 0
+    if not gamma_minimal_loading_screen_mcm.should_show_tips() then
+        return 0
+    end
+    return random(1, tip_count)
 end
 
 function get_mp_tip_number()
