@@ -1,0 +1,8 @@
+-- The engine skips the tip header, number, and body when the tip ID is zero.
+function get_tip_number()
+    return 0
+end
+
+function get_mp_tip_number()
+    return 0
+end

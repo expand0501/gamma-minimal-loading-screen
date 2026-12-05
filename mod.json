@@ -1,0 +1,6 @@
+{
+  "name": "GAMMA Minimal Loading Screen",
+  "version": "0.1.0",
+  "zip": "GAMMA_Minimal_Loading_Screen_by_Expand_{version}",
+  "versionFiles": ["src/readme.txt"]
+}
