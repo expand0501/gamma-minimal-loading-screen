@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Fixed grey side panels on widescreen loading screens: the mod now ships its own black side-panel texture.
+
 ## 1.1.0
 
 - Added an optional MCM checkbox to restore single-player loading tips. Off by default.
