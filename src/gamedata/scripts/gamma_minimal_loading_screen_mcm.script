@@ -1,7 +1,6 @@
 local defaults = {
     show_tips = false,
 }
-local show_tips
 
 function on_mcm_load()
     return {
@@ -13,23 +12,12 @@ function on_mcm_load()
 end
 
 function should_show_tips()
-    if show_tips == nil then
-        local value
-        if ui_mcm and ui_mcm.get then
-            value = ui_mcm.get("gamma_minimal_loading_screen/show_tips")
-        end
-        if value == nil then
-            value = defaults.show_tips
-        end
-        show_tips = value
+    local value
+    if ui_mcm and ui_mcm.get then
+        value = ui_mcm.get("gamma_minimal_loading_screen/show_tips")
     end
-    return show_tips
-end
-
-local function on_option_change()
-    show_tips = nil
-end
-
-function on_game_start()
-    RegisterScriptCallback("on_option_change", on_option_change)
+    if value == nil then
+        value = defaults.show_tips
+    end
+    return value
 end

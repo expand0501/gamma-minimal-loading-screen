@@ -1,4 +1,4 @@
-GAMMA Minimal Loading Screen by Expand 1.1.1
+GAMMA Minimal Loading Screen by Expand 1.1.2
 
 Black loading screen backdrop and widescreen side panels, grey progress bar, and tips hidden by default.
 To restore tips in single-player, enable Show loading tips on the mod's MCM

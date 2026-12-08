@@ -6,6 +6,8 @@ function get_tip_number()
     if not gamma_minimal_loading_screen_mcm.should_show_tips() then
         return 0
     end
+    -- As vanilla: without a seed a fresh script state can repeat the same tips.
+    math.randomseed(os.time())
     return random(1, tip_count)
 end
 

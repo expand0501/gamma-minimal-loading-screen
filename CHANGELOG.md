@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.2
+
+- Loading tips are picked with a time-based random seed again, as in vanilla, so they should not repeat between loads.
+- Made the black backdrop fully opaque outside the progress bar slot.
+- Simplified how the MCM tip setting is read.
+
 ## 1.1.1
 
 - Fixed grey side panels on widescreen loading screens: the mod now ships its own black side-panel texture.
